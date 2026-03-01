@@ -1,0 +1,146 @@
+
+
+.light{
+    background-color: white;
+    color: black;
+}
+.dark{
+    background-color: rgb(31, 31, 31);
+    color: white;
+}
+
+.navigate {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+}
+
+.navigate a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.navigate a:hover {
+    color: #ff6f61;
+}
+
+.main {
+    padding: 30px;
+}
+
+h1 {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Стили для контейнера карточек */
+.anime_cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    /* grid-template-columns - это */
+    gap: 20px;
+    padding: 10px;
+}
+
+/* Стили для карточек аниме */
+.card_anime {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card_anime:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Стили для изображения постера */
+.card_poster {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* Стили для контейнера с текстом */
+.card_box {
+    padding: 15px;
+}
+
+/* Название аниме */
+.card_title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Подзаголовок (английское название) */
+.card_subTitle {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+/* Жанры и описание */
+.card_type {
+    font-size: 14px;
+    color: #ff6f61;
+    margin-bottom: 10px;
+}
+
+.card_description {
+    font-size: 14px;
+    color: #555;
+    height: 60px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.4;
+}
+
+/* Плавное появление карточек */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.card_anime {
+    animation: fadeIn 0.5s ease-out;
+}
+.swiper-container {
+    width: 100%;
+    height: 400px;   /* Установи высоту для слайдера */
+}
+
+/* Стили для изображений в свайпере */
+.swiper-slide img {
+    width: 100%;            /* Ширина изображения будет занимать 100% контейнера */
+    height: auto;           /* Высота будет пропорциональна ширине */
+    max-height: 300px;      /* Максимальная высота изображения, можно уменьшить по желанию */
+    object-fit: contain;    /* Сохраняет пропорции изображения */
+    border-radius: 10px;    /* Скругление углов изображения */
+}
+
+/* Стили для светлой темы */
+.light {
+    background-color: white;
+    color: black;
+}
+
+/* Стили для темной темы */
+.dark {
+    background-color: #121212;
+    color: white;
+} 
+

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/about.css">
+    <link rel="stylesheet" href="../css/main.css">
+
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" /> 
+</head>
+<body class="light">
+    <header>
+        <nav class="navigate">
+            <a href="main_page.html"></a>
+            <a href="">about</a>
+        </nav>
+    </header>
+    
+    <main class="main">
+        <section>
+            <h1>main page</h1>
+
+            <div class="controls">
+                <button id="themeToggle">Theme</button>
+                <input type="text" id="searchInput" placeholder="search...">
+                <select  id="genreFilter">
+                    <option value="">all genres</option>
+                    <option value="Drama">Drama</option>
+                    <option value="Comedy">Comedy</option>
+                    <option value="Action">Action</option>
+                    <option value="Fantasy">Fantasy</option>
+                </select>
+            </div>
+
+<div class="swiper-container">
+                <div class="swiper-wrapper">
+                    <!-- Каждый swiper-slide — это отдельная карточка с изображением -->
+                    <div class="swiper-slide"> 
+                        <img src="https://anilibria.top/path/to/your-image.jpg" alt="anime image">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="https://anilibria.top/path/to/another-image.jpg" alt="anime image">" 
+                    </div>
+                    <!-- Другие слайды -->
+                </div>
+                <!-- Пагинация (если нужно) -->
+                <div class="swiper-pagination"></div>
+            </div> 
+
+            <div class="anime_cards"></div>
+
+        </section>
+    </main>
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

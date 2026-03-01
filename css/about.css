@@ -1,0 +1,115 @@
+/* Сброс стилей и базовая настройка */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+.navigate {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+}
+
+.navigate a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.navigate a:hover {
+    color: #ff6f61;
+}
+
+.main {
+    padding: 30px;
+}
+
+h1 {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.anime_info {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    margin: 0 auto;
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Стиль для изображения аниме */
+.anime_detail img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+/* Стиль для текста */
+.anime_detail h3 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.anime_detail h4 {
+    font-size: 20px;
+    color: #666;
+}
+
+.anime_detail p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-top: 10px;
+}
+
+/* Кнопки */
+.anime_buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.anime_buttons button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.back_button {
+    background-color: #ff6f61;
+    color: white;
+}
+
+.fav_button {
+    background-color: #333;
+    color: white;
+}
+
+.back_button:hover, .fav_button:hover {
+    opacity: 0.8;
+}
+
+/* Плавное появление */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+} 
